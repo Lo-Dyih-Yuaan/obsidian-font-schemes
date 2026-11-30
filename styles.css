@@ -1,0 +1,94 @@
+.font-schemes-hint {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin-bottom: 14px;
+}
+
+.font-schemes-status {
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--interactive-accent);
+	border-radius: var(--radius-m);
+	padding: 10px 12px;
+	margin: 6px 0 16px;
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.font-schemes-status-title {
+	color: var(--text-normal);
+	font-weight: var(--font-semibold);
+	margin-bottom: 4px;
+}
+
+.font-schemes-status-line {
+	margin: 2px 0;
+	word-break: break-word;
+}
+
+.font-schemes-empty {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	padding: 4px 0 10px 12px;
+	border-left: 2px solid var(--background-modifier-border);
+	margin-left: 4px;
+}
+
+.font-schemes-role-item {
+	border-left: 2px solid var(--background-modifier-border);
+	padding-left: 12px;
+	margin-left: 4px;
+}
+
+.font-schemes-drag-handle {
+	cursor: grab;
+}
+
+.font-schemes-drag-handle:active {
+	cursor: grabbing;
+}
+
+.font-schemes-role-item.font-schemes-dragging {
+	opacity: 0.5;
+}
+
+.font-schemes-role-item.font-schemes-dragover {
+	border-top: 2px solid var(--interactive-accent);
+}
+
+.font-schemes-preview {
+	margin-left: 10px;
+	padding: 1px 7px;
+	border-radius: 10px;
+	background-color: var(--background-modifier-hover);
+	color: var(--text-normal);
+	font-size: var(--font-ui-small);
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+.font-schemes-info {
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-left: 3px solid var(--interactive-accent);
+	border-radius: var(--radius-m);
+	padding: 12px 14px;
+	margin: 16px 0 6px;
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+}
+
+.font-schemes-info-title {
+	color: var(--text-normal);
+	font-weight: var(--font-semibold);
+	margin-bottom: 6px;
+}
+
+.font-schemes-info ul {
+	margin: 8px 0 0;
+	padding-left: 18px;
+}
+
+.font-schemes-info li {
+	margin: 3px 0;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "font-schemes",
+  "name": "Font Schemes",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.7",
+  "description": "Load fonts from vault folders and apply ordered font stacks to interface, text, monospace, and headings.",
+  "author": "Lo-Dyih-Yuaan, DeepSeek",
+  "authorUrl": "https://github.com/Lo-Dyih-Yuaan",
+  "isDesktopOnly": false
+}
